@@ -8,11 +8,8 @@ If you encountered any issues above or have any queries, feel free to ask for he
 I would like you to try out a few of our keyboard shortcuts and send a couple message to help you get familiar with zulip terminal.
 
 #### What do you see?
+![An image of working Zulip Terminal](https://camo.githubusercontent.com/d4efe459c212e64ae7c841e5dda288a14837bf1e/68747470733a2f2f64726976652e676f6f676c652e636f6d2f75633f6578706f72743d766965772669643d31746163325053535f47625177587a34476e7a66636f5f68696e5776464f327a61)
+Zulip Terminal is divided into three columns/divisions. **The left column** shows list of all the streams you are subscribed to and some buttons for viewing different types of messages. **The middle column** displays all the messages. **The right column** shows all the active(green)/idle(yellow)/offline(white) users.
 
-Zulip Terminal is divided into three columns/divisions.
+Now that you know what you are looking at, how about checking out some of our features using [keyboard shortcuts](https://github.com/zulip/zulip-terminal#hot-keys)... 
 
-**The left column** shows list of all the streams you are subscribed to and some buttons for viewing different types of messages.
-
-**The middle column** displays all the messages in the [current narrow](ADD LINK FOR INFO?).
-
-** The right column** 
